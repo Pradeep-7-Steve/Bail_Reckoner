@@ -1,0 +1,502 @@
+[
+  {
+    "section": "302",
+    "caseName": "Murder",
+    "isBailable": false
+  },
+  {
+    "section": "304",
+    "caseName": "Culpable homicide not amounting to murder",
+    "isBailable": false
+  },
+  {
+    "section": "307",
+    "caseName": "Attempt to murder",
+    "isBailable": false
+  },
+  {
+    "section": "376",
+    "caseName": "Rape",
+    "isBailable": false
+  },
+  {
+    "section": "420",
+    "caseName": "Cheating",
+    "isBailable": true
+  },
+  {
+    "section": "498A",
+    "caseName": "Dowry harassment",
+    "isBailable": false
+  },
+  {
+    "section": "323",
+    "caseName": "Voluntarily causing hurt",
+    "isBailable": true
+  },
+  {
+    "section": "324",
+    "caseName": "Voluntarily causing hurt by dangerous weapons",
+    "isBailable": true
+  },
+  {
+    "section": "325",
+    "caseName": "Grievous hurt",
+    "isBailable": true
+  },
+  {
+    "section": "326",
+    "caseName": "Voluntarily causing grievous hurt by dangerous weapons",
+    "isBailable": false
+  },
+  {
+    "section": "341",
+    "caseName": "Wrongful restraint",
+    "isBailable": true
+  },
+  {
+    "section": "342",
+    "caseName": "Wrongful confinement",
+    "isBailable": true
+  },
+  {
+    "section": "354",
+    "caseName": "Assault on woman to outrage modesty",
+    "isBailable": false
+  },
+  {
+    "section": "379",
+    "caseName": "Theft",
+    "isBailable": true
+  },
+  {
+    "section": "380",
+    "caseName": "Theft in dwelling house",
+    "isBailable": true
+  },
+  {
+    "section": "381",
+    "caseName": "Theft by clerk or servant",
+    "isBailable": true
+  },
+  {
+    "section": "382",
+    "caseName": "Theft after preparation to hurt",
+    "isBailable": false
+  },
+  {
+    "section": "384",
+    "caseName": "Extortion",
+    "isBailable": true
+  },
+  {
+    "section": "385",
+    "caseName": "Putting person in fear of injury to commit extortion",
+    "isBailable": true
+  },
+  {
+    "section": "386",
+    "caseName": "Extortion by putting person in fear of death",
+    "isBailable": false
+  },
+  {
+    "section": "392",
+    "caseName": "Robbery",
+    "isBailable": false
+  },
+  {
+    "section": "395",
+    "caseName": "Dacoity",
+    "isBailable": false
+  },
+  {
+    "section": "397",
+    "caseName": "Robbery with attempt to cause death",
+    "isBailable": false
+  },
+  {
+    "section": "399",
+    "caseName": "Making preparation to commit dacoity",
+    "isBailable": false
+  },
+  {
+    "section": "403",
+    "caseName": "Dishonest misappropriation of property",
+    "isBailable": true
+  },
+  {
+    "section": "406",
+    "caseName": "Criminal breach of trust",
+    "isBailable": true
+  },
+  {
+    "section": "409",
+    "caseName": "Criminal breach of trust by public servant",
+    "isBailable": false
+  },
+  {
+    "section": "411",
+    "caseName": "Dishonestly receiving stolen property",
+    "isBailable": true
+  },
+  {
+    "section": "415",
+    "caseName": "Cheating",
+    "isBailable": true
+  },
+  {
+    "section": "417",
+    "caseName": "Punishment for cheating",
+    "isBailable": true
+  },
+  {
+    "section": "447",
+    "caseName": "Criminal trespass",
+    "isBailable": true
+  },
+  {
+    "section": "448",
+    "caseName": "House-trespass",
+    "isBailable": true
+  },
+  {
+    "section": "452",
+    "caseName": "House-trespass after preparation for hurt",
+    "isBailable": false
+  },
+  {
+    "section": "463",
+    "caseName": "Forgery",
+    "isBailable": true
+  },
+  {
+    "section": "464",
+    "caseName": "Making a false document",
+    "isBailable": true
+  },
+  {
+    "section": "465",
+    "caseName": "Punishment for forgery",
+    "isBailable": true
+  },
+  {
+    "section": "468",
+    "caseName": "Forgery for purpose of cheating",
+    "isBailable": false
+  },
+  {
+    "section": "471",
+    "caseName": "Using forged document as genuine",
+    "isBailable": true
+  },
+  {
+    "section": "473",
+    "caseName": "Possession of forged documents",
+    "isBailable": false
+  },
+  {
+    "section": "474",
+    "caseName": "Possession of document known to be forged",
+    "isBailable": false
+  },
+  {
+    "section": "499",
+    "caseName": "Defamation",
+    "isBailable": true
+  },
+  {
+    "section": "500",
+    "caseName": "Punishment for defamation",
+    "isBailable": true
+  },
+  {
+    "section": "504",
+    "caseName": "Intentional insult to provoke breach of peace",
+    "isBailable": true
+  },
+  {
+    "section": "506",
+    "caseName": "Criminal intimidation",
+    "isBailable": true
+  },
+  {
+    "section": "509",
+    "caseName": "Insulting modesty of woman",
+    "isBailable": true
+  },
+  {
+    "section": "545",
+    "caseName": "Sample IPC 45",
+    "isBailable": false
+  },
+  {
+    "section": "546",
+    "caseName": "Sample IPC 46",
+    "isBailable": true
+  },
+  {
+    "section": "547",
+    "caseName": "Sample IPC 47",
+    "isBailable": false
+  },
+  {
+    "section": "548",
+    "caseName": "Sample IPC 48",
+    "isBailable": true
+  },
+  {
+    "section": "549",
+    "caseName": "Sample IPC 49",
+    "isBailable": false
+  },
+  {
+    "section": "550",
+    "caseName": "Sample IPC 50",
+    "isBailable": true
+  },
+  {
+    "section": "551",
+    "caseName": "Sample IPC 51",
+    "isBailable": false
+  },
+  {
+    "section": "552",
+    "caseName": "Sample IPC 52",
+    "isBailable": true
+  },
+  {
+    "section": "553",
+    "caseName": "Sample IPC 53",
+    "isBailable": false
+  },
+  {
+    "section": "554",
+    "caseName": "Sample IPC 54",
+    "isBailable": true
+  },
+  {
+    "section": "555",
+    "caseName": "Sample IPC 55",
+    "isBailable": false
+  },
+  {
+    "section": "556",
+    "caseName": "Sample IPC 56",
+    "isBailable": true
+  },
+  {
+    "section": "557",
+    "caseName": "Sample IPC 57",
+    "isBailable": false
+  },
+  {
+    "section": "558",
+    "caseName": "Sample IPC 58",
+    "isBailable": true
+  },
+  {
+    "section": "559",
+    "caseName": "Sample IPC 59",
+    "isBailable": false
+  },
+  {
+    "section": "560",
+    "caseName": "Sample IPC 60",
+    "isBailable": true
+  },
+  {
+    "section": "561",
+    "caseName": "Sample IPC 61",
+    "isBailable": false
+  },
+  {
+    "section": "562",
+    "caseName": "Sample IPC 62",
+    "isBailable": true
+  },
+  {
+    "section": "563",
+    "caseName": "Sample IPC 63",
+    "isBailable": false
+  },
+  {
+    "section": "564",
+    "caseName": "Sample IPC 64",
+    "isBailable": true
+  },
+  {
+    "section": "565",
+    "caseName": "Sample IPC 65",
+    "isBailable": false
+  },
+  {
+    "section": "566",
+    "caseName": "Sample IPC 66",
+    "isBailable": true
+  },
+  {
+    "section": "567",
+    "caseName": "Sample IPC 67",
+    "isBailable": false
+  },
+  {
+    "section": "568",
+    "caseName": "Sample IPC 68",
+    "isBailable": true
+  },
+  {
+    "section": "569",
+    "caseName": "Sample IPC 69",
+    "isBailable": false
+  },
+  {
+    "section": "570",
+    "caseName": "Sample IPC 70",
+    "isBailable": true
+  },
+  {
+    "section": "571",
+    "caseName": "Sample IPC 71",
+    "isBailable": false
+  },
+  {
+    "section": "572",
+    "caseName": "Sample IPC 72",
+    "isBailable": true
+  },
+  {
+    "section": "573",
+    "caseName": "Sample IPC 73",
+    "isBailable": false
+  },
+  {
+    "section": "574",
+    "caseName": "Sample IPC 74",
+    "isBailable": true
+  },
+  {
+    "section": "575",
+    "caseName": "Sample IPC 75",
+    "isBailable": false
+  },
+  {
+    "section": "576",
+    "caseName": "Sample IPC 76",
+    "isBailable": true
+  },
+  {
+    "section": "577",
+    "caseName": "Sample IPC 77",
+    "isBailable": false
+  },
+  {
+    "section": "578",
+    "caseName": "Sample IPC 78",
+    "isBailable": true
+  },
+  {
+    "section": "579",
+    "caseName": "Sample IPC 79",
+    "isBailable": false
+  },
+  {
+    "section": "580",
+    "caseName": "Sample IPC 80",
+    "isBailable": true
+  },
+  {
+    "section": "581",
+    "caseName": "Sample IPC 81",
+    "isBailable": false
+  },
+  {
+    "section": "582",
+    "caseName": "Sample IPC 82",
+    "isBailable": true
+  },
+  {
+    "section": "583",
+    "caseName": "Sample IPC 83",
+    "isBailable": false
+  },
+  {
+    "section": "584",
+    "caseName": "Sample IPC 84",
+    "isBailable": true
+  },
+  {
+    "section": "585",
+    "caseName": "Sample IPC 85",
+    "isBailable": false
+  },
+  {
+    "section": "586",
+    "caseName": "Sample IPC 86",
+    "isBailable": true
+  },
+  {
+    "section": "587",
+    "caseName": "Sample IPC 87",
+    "isBailable": false
+  },
+  {
+    "section": "588",
+    "caseName": "Sample IPC 88",
+    "isBailable": true
+  },
+  {
+    "section": "589",
+    "caseName": "Sample IPC 89",
+    "isBailable": false
+  },
+  {
+    "section": "590",
+    "caseName": "Sample IPC 90",
+    "isBailable": true
+  },
+  {
+    "section": "591",
+    "caseName": "Sample IPC 91",
+    "isBailable": false
+  },
+  {
+    "section": "592",
+    "caseName": "Sample IPC 92",
+    "isBailable": true
+  },
+  {
+    "section": "593",
+    "caseName": "Sample IPC 93",
+    "isBailable": false
+  },
+  {
+    "section": "594",
+    "caseName": "Sample IPC 94",
+    "isBailable": true
+  },
+  {
+    "section": "595",
+    "caseName": "Sample IPC 95",
+    "isBailable": false
+  },
+  {
+    "section": "596",
+    "caseName": "Sample IPC 96",
+    "isBailable": true
+  },
+  {
+    "section": "597",
+    "caseName": "Sample IPC 97",
+    "isBailable": false
+  },
+  {
+    "section": "598",
+    "caseName": "Sample IPC 98",
+    "isBailable": true
+  },
+  {
+    "section": "599",
+    "caseName": "Sample IPC 99",
+    "isBailable": false
+  }
+]

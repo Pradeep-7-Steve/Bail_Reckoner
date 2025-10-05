@@ -1,0 +1,29 @@
+<h2>Bail Eligibility Checker</h2>
+<form id="firForm" enctype="multipart/form-data">
+  <input type="text" name="ipc" placeholder="Enter IPC Section (e.g. 420)">
+  <input type="file" name="fir">
+  <button type="submit">Check Eligibility</button>
+</form>
+<div id="result"></div>
+
+<script>
+  const form = document.getElementById("firForm");
+  form.onsubmit = async (e) => {
+    e.preventDefault();
+    const formData = new FormData(form);
+    const res = await fetch("/check", {
+      method: "POST",
+      body: formData,
+    });
+    const data = await res.json();
+    document.getElementById("result").innerHTML = `
+      <p><strong>Result:</strong> ${data.result}</p>
+      <h3>Bail Petition</h3>
+      <pre>${data.petition}</pre>
+    `;
+  };
+</script>
+<link rel="stylesheet" href="/style.css">
+<p><a href="/logout">Logout</a></p>
+<p><a href="/index.html">Back to Login</a></p>
+<p><a href="/signup.html">Signup</a></p>
